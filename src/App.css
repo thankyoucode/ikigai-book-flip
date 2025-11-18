@@ -1,38 +1,151 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Serif Gujarati", serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body,
+html {
+  height: 100dvh;
+  width: 100dvw;
+  background: #0e1a26;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page {
+  background: #e1e3a6;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.page-content {
+  width: 100%;
+  height: 100%;
+  padding: 25px;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+.page-content p,
+.index-list li {
+  margin: 1.2rem 0;
+  font-size: 1.2rem;
+}
+
+.cover-front,
+.cover-back {
+  background: #6fa8dc !important; /* Ikigai Blue */
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.cover-img {
+  width: 100%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.cover-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+}
+
+.cover-subtitle {
+  margin-top: 10px;
+  font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+}
+
+.inner-page {
+  color: #222;
+}
+
+.inner-page.orange {
+  background: #e0510f;
+  color: #fff;
+}
+
+.chapter-page {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.5)
+    ),
+    url("../public/chapter-bg.jpg");
+  background-repeat: repeat;
+  background-color: #e1e3a6;
+  background-blend-mode: multiply;
+  font-family: "LMG Arun", "Shruti", "Noto Sans Gujarati", sans-serif;
+}
+
+.chapter-number {
+  font-family: "Shruti", "Gujarati MT", sans-serif;
+  font-weight: 900;
+  font-size: 8rem;
+  text-align: center;
+  color: #000;
+}
+
+.chapter-title {
+  font-size: 3rem;
+  line-height: 1.4;
+  text-align: center;
+  color: #000;
+  font-weight: 800;
+  margin: 2rem 0 1.5rem 0;
+}
+
+.quote {
+  text-align: center;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 700;
+}
+
+.text-block {
+  text-align: left;
+  font-size: clamp(0.8rem, 1.3vw, 1rem);
+  line-height: 1.5rem;
+  margin-top: 10px;
+}
+
+h3 {
+  margin-top: 12px;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
+
+.index-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  line-height: 1.8rem;
+  text-align: left;
+}
+
+.page-content img:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+
+.text-center {
+  text-align: center;
 }
